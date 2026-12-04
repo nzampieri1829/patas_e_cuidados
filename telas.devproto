@@ -1,0 +1,157 @@
+{
+	"version": 1,
+	"nodes": [
+		{
+			"id": "n6bqzme",
+			"type": "frame",
+			"name": "LOGIN",
+			"preset": "desktop",
+			"x": 455,
+			"y": 481,
+			"w": 1440,
+			"h": 900,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "khg99sz",
+					"type": "image",
+					"name": "Fundo Pastel com Cachorrinho e Gatinho.png",
+					"src": "imagens/Fundo Pastel com Cachorrinho e Gatinho.png",
+					"fit": "cover",
+					"x": 414,
+					"y": 473,
+					"w": 1483,
+					"h": 918,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "0nzenmd",
+					"type": "image",
+					"name": "logo (1).png",
+					"src": "imagens/logo (1).png",
+					"fit": "cover",
+					"x": 1154,
+					"y": 506,
+					"w": 497,
+					"h": 296,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "1jf4lhy",
+					"type": "ellipse",
+					"name": "Elipse 1",
+					"x": 1133,
+					"y": 488,
+					"w": 100,
+					"h": 100,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D10A0A",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-1jf4lhy",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "12fbcmn",
+					"type": "text",
+					"name": "Texto 1",
+					"text": "Bem-Vindo(a)!",
+					"x": 1233,
+					"y": 902,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 700,
+					"fontFamily": "Poppins",
+					"color": "#111111",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#7DB2C5",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {}
+		}
+	]
+}
